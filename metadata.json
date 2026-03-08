@@ -1,0 +1,7 @@
+{
+  "name": "Nova - Smart Chatbot System",
+  "description": "A high-end, AI-powered conversational platform featuring voice interaction, real-time intelligence via Gemini API, and a robust admin dashboard for analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
